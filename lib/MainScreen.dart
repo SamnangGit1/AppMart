@@ -123,7 +123,7 @@ class _MainscreenState extends State<Mainscreen> {
                 ],
               ),
 
-              // Username
+            
               Align(
                 alignment: Alignment.centerLeft,
                 child: Text(
@@ -138,7 +138,7 @@ class _MainscreenState extends State<Mainscreen> {
 
               SizedBox(height: 30),
 
-              // Search Bar
+        
               Row(
                 children: [
                   Expanded(
@@ -186,7 +186,7 @@ class _MainscreenState extends State<Mainscreen> {
               BannerSlider(),
               SizedBox(height: 30),
 
-              // Categories Section
+            
               _buildSectionHeader(
                 'Categories',
                 () => setState(() => _currentIndex = 1),
@@ -287,7 +287,7 @@ class _MainscreenState extends State<Mainscreen> {
     );
   }
 
-  // Page widgets
+ 
   Widget _buildCategoryPage() {
     return Scaffold(
       appBar: AppBar(
@@ -1346,3 +1346,4 @@ class _HoverBottomNavigationBarState extends State<HoverBottomNavigationBar> {
     );
   }
 }
+
